@@ -1,0 +1,13 @@
+raw_downloads/
+built_packs/
+release_packs/
+__pycache__/
+*.py[cod]
+*.nvda-addon
+.env
+*.sqlite-journal
+*.tmp
+cache.sqlite
+cache.json
+user_data.sqlite
+user_data.json

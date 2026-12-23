@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<title>Arabic Lexicon Suite 1.0.0 — User Guide</title>
+<style>
+  body { font-family: Arial, sans-serif; line-height: 1.65; max-width: 900px; margin: 24px auto; padding: 0 18px; color: #1f2933; }
+  h1, h2, h3 { color: #1b4d3e; }
+  code, kbd { background: #eef3f1; padding: 2px 6px; border-radius: 4px; font-family: Consolas, monospace; }
+  table { border-collapse: collapse; width: 100%; margin: 14px 0; }
+  th, td { border: 1px solid #cbd2d9; padding: 8px 12px; text-align: left; }
+  th { background: #eef3f1; }
+</style>
+</head>
+<body>
+  <main dir="ltr" lang="en">
+    <h1>Arabic Lexicon Suite (arabicLexicon 1.0.0)</h1>
+    <p>A comprehensive <strong>NVDA</strong> screen reader add-on giving blind Arabic readers and researchers instant, comparative access to classical and modern Arabic dictionaries via ultra-fast <strong>offline packs</strong> (&lt; 1 ms lookup), <strong>free online providers</strong>, and a <strong>quick browser bridge</strong>, with semantic HTML reports, phonetic diacritic spelling, citation search, and Word (<code>.docx</code>) / HTML export.</p>
+
+    <h2>1. Requirements and Installation</h2>
+    <ul>
+      <li>Compatible with <strong>NVDA</strong> versions <code>2024.1</code> through <code>2026.1</code>.</li>
+      <li>Zero external dependencies (Python standard library + NVDA APIs only).</li>
+      <li>Double-click <code>arabicLexicon-1.0.0.nvda-addon</code>, confirm installation, and restart NVDA.</li>
+    </ul>
+
+    <h2>2. Complete Keyboard Shortcuts (Layer: <code>NVDA+Alt+D</code>)</h2>
+    <p>Press <kbd>NVDA+Alt+D</kbd> to enter the lexicon command layer (customizable in NVDA Input Gestures), then press one of the following keys:</p>
+    <table>
+      <thead>
+        <tr>
+          <th scope="col">Key</th>
+          <th scope="col">Action</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr><td><kbd>S</kbd></td><td>Quick spoken summary from the highest-priority dictionary.</td></tr>
+        <tr><td><kbd>D</kbd></td><td>Detailed comparative HTML report across all enabled dictionaries.</td></tr>
+        <tr><td><kbd>R</kbd></td><td>Root search showing derived entries using ISRI root extraction.</td></tr>
+        <tr><td><kbd>F</kbd></td><td>Open the free-text search dialog (by entry or by root).</td></tr>
+        <tr><td><kbd>C</kbd></td><td>Detailed lookup for the Arabic word currently in the clipboard.</td></tr>
+        <tr><td><kbd>V</kbd></td><td>Spell the word letter by letter with Arabic diacritics (phonetic readout).</td></tr>
+        <tr><td><kbd>Q</kbd></td><td>Independent streaming search for Quranic, Hadith, poetic, and proverb citations.</td></tr>
+        <tr><td><kbd>O</kbd></td><td>Open the word directly in the browser (Almaany, Doha, Sharjah, Riyadh public web).</td></tr>
+        <tr><td><kbd>Y</kbd></td><td>Copy formatted scholarly citation ready to paste into Word.</td></tr>
+        <tr><td><kbd>B</kbd></td><td>Bookmark the last searched word to personal favorites.</td></tr>
+        <tr><td><kbd>L</kbd></td><td>Open Search History &amp; Personal Favorites (export to HTML or Word <code>.docx</code>).</td></tr>
+        <tr><td><kbd>P</kbd></td><td>Open the Dictionary Pack Manager and free offline dictionary store.</td></tr>
+        <tr><td><kbd>H</kbd></td><td>Announce a concise summary of all layer shortcuts.</td></tr>
+        <tr><td><kbd>Escape</kbd></td><td>Cancel and exit the lexicon layer without leaking keys.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>3. Navigation Inside Browseable Results</h2>
+    <ul>
+      <li><kbd>H</kbd>: Jump between dictionary headings, entries, and sections.</li>
+      <li><kbd>T</kbd>: Jump directly to the concise comparison table.</li>
+      <li><kbd>K</kbd>: Navigate quick-jump dictionary links and browser continuation links.</li>
+      <li><kbd>Escape</kbd>: Close the results window and return to your app.</li>
+    </ul>
+
+    <h2>4. Full Offline Dictionary Packs &amp; Document Import</h2>
+    <h3>A) Built-in Free Dictionary Store</h3>
+    <p>Press <kbd>NVDA+Alt+D</kbd> then <kbd>P</kbd> and choose <strong>Download Full Arabic Dictionaries from the Internet...</strong> to install the six full mother lexicons in ultra-fast <code>sqlite3</code>-free indexed format:</p>
+    <ul>
+      <li><strong>Lisan al-Arab</strong> (Ibn Manzur)</li>
+      <li><strong>Al-Qamus al-Muhit</strong> (Al-Fayruzabadi)</li>
+      <li><strong>Maqayis al-Lugha</strong> (Ibn Faris)</li>
+      <li><strong>Al-Mujam al-Wasit</strong> (Academy of the Arabic Language in Cairo)</li>
+      <li><strong>Al-Sihah</strong> (Al-Jawhari)</li>
+      <li><strong>Mujam al-Ghani</strong> (Abd al-Ghani Abu al-Azm)</li>
+    </ul>
+
+    <h3>B) Importing Word and Shamela Files</h3>
+    <p>Inside the Pack Manager, click <strong>Import Dictionary from Word or Shamela...</strong> and select a <code>.docx</code>, <code>.htm/.html</code>, <code>.txt</code>, or <code>.db</code> file to convert in the background and enable immediately.</p>
+
+    <h2>5. Online Providers</h2>
+    <ul>
+      <li><strong>Arabic Wiktionary</strong> and <strong>Arabic Wikipedia (Contemporary Terms)</strong>: enabled by default, free, no API key required.</li>
+      <li><strong>Riyadh Contemporary Arabic Dictionary (Siwar v1 API)</strong>: optional — enter your API key under NVDA Preferences &rarr; Settings &rarr; Arabic Lexicon and click <em>Test Siwar Key</em>.</li>
+    </ul>
+  </main>
+</body>
+</html>
