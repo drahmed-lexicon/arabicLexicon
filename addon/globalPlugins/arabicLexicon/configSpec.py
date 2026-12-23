@@ -29,7 +29,7 @@ CONFIG_SPEC: dict[str, str] = {
 	"providerOrder": "string(default='')",
 	"riyadhApiKey": "string(default='')",
 	"defaultWebDictionary": "string(default='ask')",
-	"packsCatalogUrl": "string(default='')",
+	"packsCatalogUrl": "string(default='https://github.com/drahmed-lexicon/arabicLexicon/releases/download/packs-v1/catalog.json')",
 }
 
 VALID_DIACRITICS_MODES = ("full", "partial", "none")
@@ -45,7 +45,7 @@ DEFAULTS: dict[str, Any] = {
 	"providerOrder": "",
 	"riyadhApiKey": "",
 	"defaultWebDictionary": "ask",
-	"packsCatalogUrl": "",
+	"packsCatalogUrl": "https://github.com/drahmed-lexicon/arabicLexicon/releases/download/packs-v1/catalog.json",
 }
 
 

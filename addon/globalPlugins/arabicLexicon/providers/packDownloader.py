@@ -41,7 +41,7 @@ from .documentImporter import _cleanTaxonomyHeadword
 from .online.httpClient import DEFAULT_USER_AGENT, fetchJson, logNetworkWarning
 from .packManager import PackInfo, PackManager
 
-DEFAULT_CATALOG_URL = "https://huggingface.co/datasets/mundiah/arabic-dictionaries/resolve/main/catalog.json"
+DEFAULT_CATALOG_URL = "https://github.com/drahmed-lexicon/arabicLexicon/releases/download/packs-v1/catalog.json"
 
 # Canonical mapping for the 6 featured Arabic mother dictionaries.
 FEATURED_DICTIONARIES: dict[str, dict[str, str]] = {
